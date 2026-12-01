@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Where It Hurts</title>
+  <meta name="description" content="A pictogram pain board for patients and clinicians who do not share a language. Works offline, no account, nothing leaves the device.">
+  <meta name="theme-color" content="#F7F6F3">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="brand"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg><span>Where It Hurts</span></div>
+    <nav class="steps" id="steps" aria-label="Steps"></nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="bar" id="bar"></footer>
+  <div class="sr-only" id="live" aria-live="polite"></div>
+  <noscript><p class="wrap">Where It Hurts needs JavaScript to run.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

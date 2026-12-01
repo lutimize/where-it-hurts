@@ -1,0 +1,17 @@
+{
+  "name": "where-it-hurts",
+  "version": "1.0.0",
+  "description": "Where It Hurts: a pictogram pain board for patients and clinicians who do not share a language. Offline, no account, nothing leaves the device.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "playwright-core": "1.64.1"
+  }
+}
